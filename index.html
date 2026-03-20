@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/splitter.css">
+  <title>Splitter</title>
+</head>
+
+<body>
+
+<div class="splitter__wrapper">
+  <img class="splitter__logo" src="assets/img/SPLITTER.svg" alt="Splitter Logo">
+<div class="splitter">
+<div class="splitter__container">
+      <section class="splitter-bill">
+        <div class="splitter-bill__header">
+          <label for="bill">Bill</label>
+          <input class="splitter-bill__amount" type="number" id="bill" placeholder="0"/>
+          </div>
+
+          <div class="splitter-bill__main">
+            <div class="splitter-bill__tip">
+              <label for="tip">Select Tip %</label>
+              <div class="splitter-bill__tip-options">
+                <input type="radio" id="tip-5" name="tip" value="5" />
+                <label class="splitter-bill__btn" for="tip-5">5%</label>
+                <input type="radio" id="tip-10" name="tip" value="10" />
+                <label class="splitter-bill__btn" for="tip-10">10%</label>
+                <input type="radio" id="tip-15" name="tip" value="15" />
+                <label class="splitter-bill__btn" for="tip-15">15%</label>
+                <input type="radio" id="tip-25" name="tip" value="25" />
+                <label class="splitter-bill__btn" for="tip-25">25%</label>
+                <input type="radio" id="tip-50" name="tip" value="50" />
+                <label class="splitter-bill__btn" for="tip-50">50%</label>
+                <input class="splitter-bill__tip-custom" type="number" id="tip-custom" placeholder="Custom"  />
+              </div>
+            </div>
+          </div>
+
+          <div class="splitter-bill__footer">
+            <div class="splitter-bill__people">
+              <label for="people">Number of People</label>
+              <input class="splitter-bill__people-input" type="number" id="people" placeholder="0"/>
+            </div>
+      </div>
+    </section>
+
+
+      <section class="splitter-results">
+        <div class="splitter-results__header">
+          <div class="splitter-results__tip">
+            <div class="splitter-results__text">
+            <p class="splitter-results__label">Tip Amount</p>
+            <p class="splitter-results__person">/ person</p>
+            </div>
+            <span class="splitter-results__value" id="tip-amount">$0.00</span>
+          </div>
+
+          <div class="splitter-results__total">
+            <div class="splitter-results__text">
+            <p class="splitter-results__label">Total</p>
+            <p class="splitter-results__person">/ person</p>
+          </div>
+            <span class="splitter-results__value" id="total-person">$0.00</span>
+            </div>
+          </div>
+
+          <button class="splitter-results__reset" id="reset-btn">RESET</button>
+      </section>
+</div>
+</div>
+</div>
+<script src="js/splitter.js"></script>
+</body>
+</html>
