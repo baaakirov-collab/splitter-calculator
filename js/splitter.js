@@ -141,6 +141,9 @@ customTip.addEventListener(`input`, function () {
     customTip.value = 0;
   }
   calculate(Number(customTip.value));
+    tipRadios.forEach(radio => {
+    radio.checked = false;
+  });
 });
 
 const tipRadios = document.querySelectorAll('.splitter input[type="radio"]');
@@ -151,5 +154,4 @@ resetBtn.addEventListener(`click`, function () {
   document.querySelector(`#people`).value = ``;
   document.querySelector(`#tip-amount`).textContent = `0.00`;
   document.querySelector(`#total-person`).textContent = `0.00`;
-  tipRadios.forEach(radio => radio.checked = false);
 });
