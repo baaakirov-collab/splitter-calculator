@@ -68,7 +68,6 @@
 //   if (peopleValue === 0) return;
 // });
 
-
 // const customTip = document.querySelector(`#tip-custom`);
 // customTip.addEventListener(`click`, function () {
 //   const bill = document.querySelector(`#bill`).value;
@@ -95,8 +94,6 @@
 // });
 
 // -------------------------------------------------------------------------------------------------------------------
-
-
 
 function calculate(tipPercent) {
   const bill = document.querySelector(`#bill`).value;
@@ -141,7 +138,7 @@ customTip.addEventListener(`input`, function () {
     customTip.value = 0;
   }
   calculate(Number(customTip.value));
-    tipRadios.forEach(radio => {
+  tipRadios.forEach((radio) => {
     radio.checked = false;
   });
 });
